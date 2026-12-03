@@ -1,4 +1,4 @@
-![Kinora: local-first TV, film, audio, and local media](https://raw.githubusercontent.com/millsydotdev/KinoraTV/main/.github/social-preview.png)
+![Kinora: local-first TV, film, audio, and local media](https://repository-images.githubusercontent.com/1459240355/90aef656-93ea-4b1f-8ca9-455c7cf739cb)
 
 # Hi, I’m Millsy
 
